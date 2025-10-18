@@ -1,0 +1,117 @@
+Start testing: Sep 26 20:39 India Standard Time
+----------------------------------------------------------
+1/4 Testing: OrderBookTest.AddSingleLimitOrder
+1/4 Test: OrderBookTest.AddSingleLimitOrder
+Command: "C:/Users/Gajendra/Desktop/Project/matching_engine/build_mingw/run_tests.exe" "--gtest_filter=OrderBookTest.AddSingleLimitOrder" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Gajendra/Desktop/Project/matching_engine/build_mingw
+"OrderBookTest.AddSingleLimitOrder" start time: Sep 26 20:39 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\Gajendra\Desktop\Project\matching_engine\build_mingw\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = OrderBookTest.AddSingleLimitOrder
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from OrderBookTest
+[ RUN      ] OrderBookTest.AddSingleLimitOrder
+[ORDER BOOK] Added Order 1: 10 @ 100
+[       OK ] OrderBookTest.AddSingleLimitOrder (0 ms)
+[----------] 1 test from OrderBookTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"OrderBookTest.AddSingleLimitOrder" end time: Sep 26 20:39 India Standard Time
+"OrderBookTest.AddSingleLimitOrder" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/4 Testing: OrderBookTest.SimpleFullMatch
+2/4 Test: OrderBookTest.SimpleFullMatch
+Command: "C:/Users/Gajendra/Desktop/Project/matching_engine/build_mingw/run_tests.exe" "--gtest_filter=OrderBookTest.SimpleFullMatch" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Gajendra/Desktop/Project/matching_engine/build_mingw
+"OrderBookTest.SimpleFullMatch" start time: Sep 26 20:39 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\Gajendra\Desktop\Project\matching_engine\build_mingw\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = OrderBookTest.SimpleFullMatch
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from OrderBookTest
+[ RUN      ] OrderBookTest.SimpleFullMatch
+[ORDER BOOK] Added Order 1: 5 @ 101
+[TRADE EXECUTED] 5 BTC-USD @ 101 (Maker: 1, Taker: 2)
+[       OK ] OrderBookTest.SimpleFullMatch (0 ms)
+[----------] 1 test from OrderBookTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"OrderBookTest.SimpleFullMatch" end time: Sep 26 20:39 India Standard Time
+"OrderBookTest.SimpleFullMatch" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/4 Testing: OrderBookTest.CancelOrder
+3/4 Test: OrderBookTest.CancelOrder
+Command: "C:/Users/Gajendra/Desktop/Project/matching_engine/build_mingw/run_tests.exe" "--gtest_filter=OrderBookTest.CancelOrder" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Gajendra/Desktop/Project/matching_engine/build_mingw
+"OrderBookTest.CancelOrder" start time: Sep 26 20:39 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\Gajendra\Desktop\Project\matching_engine\build_mingw\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = OrderBookTest.CancelOrder
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from OrderBookTest
+[ RUN      ] OrderBookTest.CancelOrder
+[ORDER BOOK] Added Order 1: 10 @ 100
+[       OK ] OrderBookTest.CancelOrder (0 ms)
+[----------] 1 test from OrderBookTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"OrderBookTest.CancelOrder" end time: Sep 26 20:39 India Standard Time
+"OrderBookTest.CancelOrder" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/4 Testing: OrderBookTest.NoMatchDifferentPrices
+4/4 Test: OrderBookTest.NoMatchDifferentPrices
+Command: "C:/Users/Gajendra/Desktop/Project/matching_engine/build_mingw/run_tests.exe" "--gtest_filter=OrderBookTest.NoMatchDifferentPrices" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Gajendra/Desktop/Project/matching_engine/build_mingw
+"OrderBookTest.NoMatchDifferentPrices" start time: Sep 26 20:39 India Standard Time
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\Gajendra\Desktop\Project\matching_engine\build_mingw\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = OrderBookTest.NoMatchDifferentPrices
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from OrderBookTest
+[ RUN      ] OrderBookTest.NoMatchDifferentPrices
+[ORDER BOOK] Added Order 1: 10 @ 102
+[ORDER BOOK] Added Order 2: 10 @ 101
+[       OK ] OrderBookTest.NoMatchDifferentPrices (0 ms)
+[----------] 1 test from OrderBookTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"OrderBookTest.NoMatchDifferentPrices" end time: Sep 26 20:39 India Standard Time
+"OrderBookTest.NoMatchDifferentPrices" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Sep 26 20:39 India Standard Time
